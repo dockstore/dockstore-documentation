@@ -174,6 +174,7 @@ Notebook Environments
    end-user-topics/end-user-topics
    end-user-topics/categories
    end-user-topics/faceted-search
+   end-user-topics/mcp-server
    end-user-topics/starring
    end-user-topics/language-support
    end-user-topics/ORCID

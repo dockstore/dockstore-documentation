@@ -85,7 +85,7 @@ If you are unfamiliar with Docker or how to write descriptor files, check out th
 Dockstore:
 
 - has varying levels of support for images registered on Quay.io, DockerHub, GitLab, Amazon ECR, GitHub Container Registry, and Seven Bridges
-- supports descriptor files hosted on GitHub (but you should use GitHub App registration), BitBucket, GitLab, or written on Dockstore
+- supports descriptor files hosted on GitHub (but you should use GitHub App registration), GitLab, or written on Dockstore
 - supports descriptor files written in CWL or WDL (WDL "tools" are supported but strongly advised against. Please register as a workflow)
 
 The most convenient way to register your legacy tool and manage it on Dockstore is to have your image registered on Quay.io, your descriptor files hosted on GitHub, and choose our quick registration path.
@@ -111,7 +111,7 @@ CWL and Galaxy classify tools and workflows differently, so only descriptor file
 
 Dockstore:
 
-- has varying levels of support for descriptor files registered on GitHub, BitBucket, and GitLab, or written on Dockstore
+- has varying levels of support for descriptor files registered on GitHub and GitLab, or written on Dockstore
 - supports descriptor files written in CWL, WDL, Galaxy, and Nextflow
 - offers four different workflow registration paths
 

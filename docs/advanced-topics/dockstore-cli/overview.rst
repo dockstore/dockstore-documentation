@@ -77,7 +77,7 @@ You can see the individual commands available to a mode by typing ``dockstore <m
 
       wes              :  calls a Workflow Execution Schema API (WES) for a version of a Workflow
 
-      manual_publish   :  registers a Github, Gitlab or Bitbucket workflow in Dockstore and then attempts to publish
+      manual_publish   :  registers a Github or Gitlab workflow in Dockstore and then attempts to publish
 
       update_workflow  :  updates certain fields of a workflow
 

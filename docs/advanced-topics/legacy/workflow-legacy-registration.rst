@@ -7,7 +7,7 @@ Legacy Workflow Registration Methods
 
 .. include:: /getting-started/github-apps/note--legacy-dont-sync.rst
 
-If you would prefer not to use GitHub App registration for your workflows, you can instead use one of these methods. These methods will work if your workflow is hosted on GitHub, GitLab, or BitBucket.
+If you would prefer not to use GitHub App registration for your workflows, you can instead use one of these methods. These methods will work if your workflow is hosted on GitHub or GitLab.
 
 There are some ways to make the legacy registration process more seamless.
 
@@ -51,7 +51,7 @@ the sliders can be in.
 If sliders are in the off state then you can turn them on to quickly register
 a workflow for the repository. Once registered you can customize the workflow
 path, test parameter path, descriptor language, etc. The workflow will then need to
-be refreshed to get it synced up with Bitbucket/GitLab.
+be refreshed to get it synced up with GitLab.
 
 .. note:: Some users have multiple workflows within one Git repository, however each
    workflow entry on Dockstore only contains a single workflow. This is

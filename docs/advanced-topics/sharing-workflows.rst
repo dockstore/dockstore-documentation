@@ -24,7 +24,7 @@ order to share a workflow:
 -  The sharing feature is only enabled for Dockstore-hosted workflows.
    It is not enabled for tools, nor is it enabled for workflows whose
    source code lives on external version control system such as GitHub,
-   Bitbucket, etc.
+   GitLab, etc.
 
 The account/email you are sharing with does not have to correspond to a
 single user. It can also correspond to a user group.

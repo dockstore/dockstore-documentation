@@ -63,7 +63,6 @@ Quay.io accounts established. However, Dockstore supports the following
 external services:
 
 * GitHub
-* Bitbucket
 * GitLab
 * Quay.io
 

@@ -36,7 +36,7 @@ Highlighted new features include:
 -  ability to
    :ref:`configure <alternative-cwl-launchers>`
    Cromwell and Bunny (rabix) version or use the `generic cwl-runner
-   interface <https://github.com/common-workflow-language/cwltool/blob/master/cwltool/schemas/v1.1.0-dev1/cwl-runner.cwl>`__
+   interface <https://github.com/common-workflow-language/cwltool/blob/main/src/cwltool/schemas/v1.1.0-dev1/cwl-runner.cwl>`__
    to run cwl
 -  ability to :ref:`POST notifications <notifications>`
    during workflow execution to a custom endpoint

@@ -77,6 +77,7 @@ linkcheck_ignore = [
     'https://elwazi.org/',
     'https://blog.dnastack.com/introducing-workflows-the-new-standard-in-cloud-bioinformatics-787a59b1d5c6',
     # These links works but the CircleCI client gets denied
+    'https://mybinder.org/',
     'https://bcc2020.sched.com/event/c4pR/reproducible-analysis-in-the-cloud-with-dockstore-and-terra',
     'https://bcc2020.sched.com/event/c46B/dockstore-fundamentals-introduction-to-docker-and-descriptors-for-reproducible-analysis',
     # TODO remove after AGC ticket is done #5926

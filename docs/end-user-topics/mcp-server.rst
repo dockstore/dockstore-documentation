@@ -59,3 +59,6 @@ This section is written for AI agents that are using the server.
 * Services are not indexed, so you cannot search for them.
 * Unpublished and hidden entries cannot be found, so a missing entry does not prove that it does not exist.
 * Link to entries with the website URL the server returns instead of building one yourself.
+
+.. discourse::
+    :topic_identifier: 12560

@@ -7,7 +7,7 @@ your repositories more organized, findable, and usable for others on Dockstore.
 
 Structuring and Organizing Your Git Repositories
 ----------------------------------------------------------------
-Unless you're writing your tool/workflow directly on Dockstore, your entry will be hosted on a Git repository (we currently support integration with GitHub, Bitbucket, and GitLab).
+Unless you're writing your tool/workflow directly on Dockstore, your entry will be hosted on a Git repository (we currently support integration with GitHub and GitLab).
 Whichever repository service you use, we recommend that your tool and workflow repositories are put under a non-personal organization, if possible.
 This allows for better organization and collaboration, and also provides a fallback for others if you become inactive on the git repository site.
 

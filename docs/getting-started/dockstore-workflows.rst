@@ -22,7 +22,7 @@ an infrastructure like `Galaxy <https://usegalaxy.org/>`__ will provide
 the ability to execute a CWL, WDL, or Galaxy workflow respectively.
 
 This tutorial does not go through the creation of a workflow and its
-registration to GitHub, Bitbucket or GitLab. It assumes that you already
+registration to GitHub or GitLab. It assumes that you already
 have a repository which contains a workflow and are now trying to register
 it in Dockstore.
 
@@ -31,7 +31,7 @@ Register Your Workflow in Dockstore
 .. include:: /getting-started/github-apps/note--registration.rst
 
 There are a variety of ways to get your workflows into Dockstore. GitHub App registration is the
-recommended way to register for all new workflows on Dockstore using GitHub. The legacy registration process is used for Bitbucket and GitLab.
+recommended way to register for all new workflows on Dockstore using GitHub. The legacy registration process is used for GitLab.
 
 Register Your Workflow to Automatically Sync with GitHub (Recommended)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -83,7 +83,7 @@ Legacy Registration Methods
 
 .. include:: /getting-started/github-apps/note--legacy-dont-sync.rst
 
-If you are using BitBucket or GitLab and would prefer not to use GitHub, or if you are using GitHub but do not wish to install our app, our legacy registration methods have you covered. Several options are available to you and described in our :doc:`legacy registration methods documentation </advanced-topics/legacy/workflow-legacy-registration>`.
+If you are using GitLab and would prefer not to use GitHub, or if you are using GitHub but do not wish to install our app, our legacy registration methods have you covered. Several options are available to you and described in our :doc:`legacy registration methods documentation </advanced-topics/legacy/workflow-legacy-registration>`.
 
 Sharing Your Workflow
 ----------------------

@@ -8,7 +8,7 @@ This comprehensive document contains best practices for developing secure tools 
 Version Control Best Practices
 -----------------------------------
 
-- Host your source code, workflow descriptor file, and Dockerfile in a git repository. Dockstore currently supports GitHub, BitBucket, and GitLab. We recommend GitHub because the :doc:`GitHub App integrates easily with Dockstore <../../getting-started/github-apps/github-apps-landing-page>`. If you are new to using version control, you can start with these introductory documents:
+- Host your source code, workflow descriptor file, and Dockerfile in a git repository. Dockstore currently supports GitHub and GitLab. We recommend GitHub because the :doc:`GitHub App integrates easily with Dockstore <../../getting-started/github-apps/github-apps-landing-page>`. If you are new to using version control, you can start with these introductory documents:
 
 	- `Version Control with Git <https://swcarpentry.github.io/git-novice/>`_	
 	- `Git Skills for New and Prospective Maintainers <https://www.youtube.com/watch?v=uvWhSYBkZJ0>`_
@@ -154,7 +154,7 @@ Interoperable
 - Provide a parameter file (JSON or YAML) containing example parameters used for launching your workflow. 
 
 	- The parameter file is where you should link to open access test data for your tool or workflow (learn more in :ref:`reusable`).
-	- You can submit multiple parameter files so consider sharing one for a local run (you can use the :ref:`launch-dockstore-cli` to launch tools and workflows locally) as well as examples for a launch-with partner (such as `BioData Catalyst <https://bdcatalyst.gitbook.io/biodata-catalyst-documentation/analyze-data/dockstore/launch-workflows-with-biodata-catalyst>`_ or :doc:`AnVIL <../../launch-with/anvil-launch-with>`).
+	- You can submit multiple parameter files so consider sharing one for a local run (you can use the :ref:`launch-dockstore-cli` to launch tools and workflows locally) as well as examples for a launch-with partner (such as `BioData Catalyst <https://bdcatalyst.gitbook.io/biodata-catalyst-documentation/written-documentation/community-tools-and-integration-1/bring-your-own-tool-s-to-biodata-catalyst/version-control-publishing-and-validation-of-workflows>`_ or :doc:`AnVIL <../../launch-with/anvil-launch-with>`).
 
 - Provide a :doc:`checker workflow </advanced-topics/checker-workflows>`. 
 

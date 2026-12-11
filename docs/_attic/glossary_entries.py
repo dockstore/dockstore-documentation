@@ -100,12 +100,13 @@ CloudComputing = GlossEntry("cloud computing",
 	institute="", 
 	pronunciation='')
 
-Catagories = GlossEntry("categories", 
-	acronym_full="", 
-	definition="A group of workflows or tools curated by Dockstore with a similar scientific purpose.", 
-	furtherreading="", 
-	institute="", 
-	pronunciation='')
+Catagories = GlossEntry("category",
+	acronym_full="",
+	definition="A grouping of Dockstore entries that share the same trait. They might relate to the same scientific topic, perform the same operation, input/output the same type of data or format, etc.",
+	furtherreading="",
+	institute="",
+	pronunciation='',
+	seealso="[EDAM]")
 
 Collections = GlossEntry("collection", 
 	acronym_full="", 
@@ -233,7 +234,14 @@ EC2 = GlossEntry("EC2",
 	institute="", 
 	pronunciation='')
 
-Egress = GlossEntry("egress", 
+EDAM = GlossEntry("EDAM",
+	acronym_full="",
+	definition="An ontology of bioinformatics concepts, covering operations, topics, formats, and data types.  Dockstore derives its AI-curated [category] structure from EDAM, which it enhances with additional AI-suggested categories not present in the original ontology.",
+	furtherreading="https://edamontology.org/",
+	institute="",
+	pronunciation='')
+
+Egress = GlossEntry("egress",
 	acronym_full="", 
 	definition="The action of leaving a place. In the context of [cloud computing], data egress refers to data being moved from one location to another, such as from the cloud to a local machine, between cloud providers, and between locations of a single cloud provider. Data egress often results in the charge of fees (usually called egress charges). Data egress can be one of the most expensive cloud costs incurred. Sometimes, the person hosting the file is charged for data egress. Other times, the person downloading the file is charged (such as when downloading files from a Google bucket that has the requester-pays option enabled).", 
 	furtherreading="", 
@@ -515,7 +523,7 @@ ParameterFile = GlossEntry("parameter file",
 
 ParentImage = GlossEntry("parent image", 
 	definition="A [Docker image] which acts as the base upon which another Docker image is built. For example, including ``FROM ubuntu:22.04`` in a [Dockerfile] means that the resulting image will include everything inside ubuntu:22.04, plus any changes made by other commands in the Dockerfile. Parent images are sometimes called base images, but strictly speaking a base image is different (see further reading).", 
-	furtherreading="https://docs.docker.com/glossary/#parent-image")
+	furtherreading="https://docs.docker.com/build/building/base-images/")
 
 Preemptible = GlossEntry("preemptible", 
 	acronym_full="", 

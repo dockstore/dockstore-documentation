@@ -128,6 +128,21 @@ A helpdesk ticket may be an option for privacy complaints or other urgent non-se
 
 :ref:`(back to top) <topFAQ>`
 
+How are WDL tools treated in Dockstore?
+-----------------------------------------------------------------------
+
+In short, we allow WDL tools but since they are vaguely defined in WDL compared to CWL tools, they are not well supported.
+
+As a longer explanation, CWL has a concept of a `command-line tool <https://www.commonwl.org/v1.2/CommandLineTool.html>`__ which is very distinct from the definition of a `workflow <https://www.commonwl.org/v1.2/Workflow.html>`__.
+In WDL, we can consider WDL documents that only have a single task to be analogous to the concept of a tool. This can also be called a `callable task <https://github.com/broadinstitute/cromwell/blob/92/wom/src/main/scala/wom/executable/WomBundle.scala#L19>`__
+and Cromwell (a WDL engine) can  run these callable tasks directly.
+
+We currently recommend that if you have a WDL tool that is not part of a larger workflow and is truly intended to be shared as a library function, you can share this as a WDL tool using github app registration.
+See :doc:`/getting-started/github-apps/github-apps-landing-page` for a general tutorial.
+
+
+:ref:`(back to top) <topFAQ>`
+
 How do I cite Dockstore?
 ------------------------
 
@@ -137,6 +152,18 @@ paper <https://dx.doi.org/10.12688/f1000research.10137.1>`__.
 For citing the actual code, we recommend looking at our Zenodo entry.
 You will find a variety of citation styles and ways to export it at
 |DOI|.
+
+:ref:`(back to top) <topFAQ>`
+
+How is Dockstore's support for WDL 1.1?
+---------------------------------------
+
+Support for WDL 1.1 is in-progress. Dockstore relies on an integration with Cromwell to parse WDL 1.1 and after `full support <https://github.com/broadinstitute/cromwell/releases/tag/92>`__ was released in January 2026, we are working on adding full support to Dockstore.
+
+In the meantime, parsing of WDL imports in 1.1 remains functional, distribution of workflows via GA4GH TRS, and launching of workflows into platform partners such as `terra.bio <https://terra.bio/>`__ are functional.
+Validation of WDL 1.1 workflows, the tools tab, and the DAG display will be non-functional.
+
+WDL workflows whose versions are all WDL 1.1 can now be published. Because validation of WDL 1.1 is not yet supported, Dockstore cannot validate these versions before publication, so check that your workflow is correct before you publish it.
 
 :ref:`(back to top) <topFAQ>`
 

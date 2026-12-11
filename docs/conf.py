@@ -40,7 +40,7 @@ release = u''
 # needs_sphinx = '1.0'
 
 # https://github.com/sphinx-doc/sphinx/issues/7369 403 blocks by support.orcid.org
-user_agent = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/96.0.4664.45 Safari/537.36'
+user_agent = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
 
 # Add any Sphinx extension module names here, as strings. They can be
 # extensions coming with Sphinx (named 'sphinx.ext.*') or your custom
@@ -70,12 +70,14 @@ linkcheck_ignore = [
     'launch-with/galaxy-launch-with.html', 'launch-with/seqera-platform-launch-with.html', 'launch-with/terra-launch-with.html',
     'launch-with/google-colab-launch-with.html', 'launch-with/github-codespaces-launch-with.html', 'launch-with/mybinder-launch-with.html',
     'https://doi.org/*',
+    'https://www.ucsc.edu',
     # Confusing, linkcheck and curl report expired cert, but cert date is correct in browser
     'https://support.orcid.org/hc/en-us/articles/360006971593-Do-you-have-more-than-one-account',
     # elwazi cert expired, remove when renewed
     'https://elwazi.org/',
     'https://blog.dnastack.com/introducing-workflows-the-new-standard-in-cloud-bioinformatics-787a59b1d5c6',
     # These links works but the CircleCI client gets denied
+    'https://mybinder.org/',
     'https://bcc2020.sched.com/event/c4pR/reproducible-analysis-in-the-cloud-with-dockstore-and-terra',
     'https://bcc2020.sched.com/event/c46B/dockstore-fundamentals-introduction-to-docker-and-descriptors-for-reproducible-analysis',
     # TODO remove after AGC ticket is done #5926
@@ -92,7 +94,13 @@ linkcheck_ignore = [
     'https://medium.com/better-programming/how-to-version-your-docker-images-1d5c577ebf54',
     'https://medium.com/dockstore/dockstore-partners-with-aws-agc-to-make-launching-workflows-quick-and-easy-7213510dabd8',
     # also biocontainers, wtf
-    'https://biocontainers.pro/#/registry'
+    'https://biocontainers.pro/#/registry',
+    # looks like all the zenodo links banned our user agent, but it doesn't make sense to find an alternative
+    'https://about.zenodo.org/',
+    'https://zenodo.org',
+    'https://zenodo.org/badge/DOI/10.5281/zenodo.18318753.svg',
+    'https://zenodo.org/account/settings/github/',
+    'https://zenodo.org/communities/dockstore'
     ]
 
 
@@ -167,7 +175,13 @@ html_logo = 'assets/images/Dockstore-Documentation-horizontal-white.png'
 # Set canonical URL from the Read the Docs Domain
 html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "")
 
-html_context = {}
+html_context = {
+    "display_github": True, # Integrate GitHub
+    "github_user": "dockstore", # Username
+    "github_repo": "dockstore-documentation", # Repo name
+    "github_version": "develop", # Version
+    "conf_py_path": "/docs/", # Path in the checkout to the docs root
+}
 
 html_context["READTHEDOCS"] = False
 

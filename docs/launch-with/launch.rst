@@ -104,7 +104,7 @@ Nextflow CLI. However, the Nextflow CLI offers many of the same benefits
 as the Dockstore CLI.
 
 All non-hosted workflows in Dockstore are associated with a Git
-repository from GitHub, BitBucket, or GitLab. With the Nextflow CLI we
+repository from GitHub or GitLab. With the Nextflow CLI we
 can launch a Dockstore workflow by using this Git repository information
 through `pipeline
 sharing <https://www.nextflow.io/docs/latest/sharing.html#pipeline-sharing>`__.
@@ -117,9 +117,6 @@ workflow is stored on. See the link above for more advanced usage.
 
     # Run workflow from GitHub (--hub github is optional)
     nextflow run organization/my-workflow --hub github
-
-    # Run workflow from BitBucket
-    nextflow run organization/my-workflow --hub bitbucket
 
     # Run workflow from GitLab
     nextflow run organization/my-workflow --hub gitlab

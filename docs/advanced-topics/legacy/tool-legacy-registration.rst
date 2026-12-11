@@ -32,7 +32,7 @@ format (look below to manual registration for more complex formats). For
 quick registration, we look through your Quay.io images and see if any
 are set up as `automated
 builds <https://docs.quay.io/guides/building.html>`__. Using those to
-track back to your GitHub, Bitbucket, or GitLab accounts, we list all
+track back to your GitHub or GitLab accounts, we list all
 pairs of Docker images with git repositories that you have access to on
 those services. When we discover both of these, we create an unpublished
 entry in the interface below. We consider these tools as automated since
@@ -161,7 +161,7 @@ will appear as below:
 
    Register Tool Manual
 
-Select 'Use CWL, WDL or Nextflow from GitHub, BitBucket, etc' and click
+Select 'Use CWL, WDL or Nextflow from GitHub, GitLab, etc' and click
 next.
 
 The Source Code Repository and Image Registry fields must be filled out,
@@ -201,7 +201,7 @@ versions of the image. The tag creation modal will appear:
    Edit Version Tag Dialogue
 
 The fields in the form should correspond to the actual values on
-GitHub/Bitbucket/GitLab and Quay.io/Docker Hub in order for the
+GitHub/GitLab and Quay.io/Docker Hub in order for the
 information to be useful to other users. Selecting ``Hidden`` will
 prevent the tag from appearing in the public listing of tags for the
 image.
@@ -255,7 +255,7 @@ and has two modes.
     ------------------
 
 First, we will work in tool mode (``dockstore tool``). We recommend you
-first ``dockstore tool refresh`` to ensure the latest GitHub, Bitbucket,
+first ``dockstore tool refresh`` to ensure the latest GitHub,
 GitLab and Quay.io information is indexed properly.
 
 ::
@@ -324,7 +324,7 @@ Docker images you wish to (quick) publish have the following qualities:
 1. Public
 2. At least one valid tag. In order to be valid, a tag has to:
 
-   -  be automated from a GitHub, Bitbucket, or GitLab reference
+   -  be automated from a GitHub or GitLab reference
    -  have the reference be linked to the ``Dockerfile``
    -  have the reference be linked a corresponding ``Dockstore.cwl``
 

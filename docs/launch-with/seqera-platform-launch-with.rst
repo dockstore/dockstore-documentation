@@ -34,7 +34,7 @@ Limitations
 -----------
 
 Seqera Platform runs a workflow by cloning its git repository and checking out the specified branch. Unlike other launch-with partners, it does not
-fetch the workflow content directly from Dockstore. The Nextflow version on Dockstore can be out of sync with the version on GitHub, Bitbucket, or GitLab.
+fetch the workflow content directly from Dockstore. The Nextflow version on Dockstore can be out of sync with the version on GitHub or GitLab.
 When determining the exact workflow contents being run on Seqera Platform, refer to the git repository.
 
 

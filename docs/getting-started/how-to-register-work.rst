@@ -4,7 +4,7 @@
 
     - Register your tool to automatically sync using GitHub Apps
 
-  - Hosted on BitBucket or GitLab?
+  - Hosted on GitLab?
 
     - Register using legacy tool registration methods or consider uploading your work to GitHub
 
@@ -14,6 +14,6 @@
 
     - Register your workflow to automatically sync using GitHub Apps
 
-  - Hosted on BitBucket or GitLab?
+  - Hosted on GitLab?
 
     - Register using legacy workflow registration methods or consider uploading your work to GitHub

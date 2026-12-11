@@ -8,7 +8,7 @@ This comprehensive document contains best practices for developing secure tools 
 Version Control Best Practices
 -----------------------------------
 
-- Host your source code, workflow descriptor file, and Dockerfile in a git repository. Dockstore currently supports GitHub, BitBucket, and GitLab. We recommend GitHub because the :doc:`GitHub App integrates easily with Dockstore <../../getting-started/github-apps/github-apps-landing-page>`. If you are new to using version control, you can start with these introductory documents:
+- Host your source code, workflow descriptor file, and Dockerfile in a git repository. Dockstore currently supports GitHub and GitLab. We recommend GitHub because the :doc:`GitHub App integrates easily with Dockstore <../../getting-started/github-apps/github-apps-landing-page>`. If you are new to using version control, you can start with these introductory documents:
 
 	- `Version Control with Git <https://swcarpentry.github.io/git-novice/>`_	
 	- `Git Skills for New and Prospective Maintainers <https://www.youtube.com/watch?v=uvWhSYBkZJ0>`_
